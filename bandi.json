@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "bandi": [
   {
    "nome": "Nuova Sabatini",
@@ -310,8 +310,8 @@
    ],
    "formaTxt": "Fondo perduto fino a 140.000 €",
    "apre": "2026-11-25",
-   "chiude": null,
-   "statoTxt": "Sportello aperto dal 25/11/2026 ore 12 fino a esaurimento (dotazione 20 mln) – rischio esaurimento rapido",
+   "chiude": "2026-11-26",
+   "statoTxt": "Edizione 2026 chiusa il 26/11/2026 per esaurimento risorse (domande del 25/11 in ordine cronologico). Bando ricorrente: nuova edizione attesa nel 2027",
    "sogg": [
     "imp",
     "start",
@@ -334,7 +334,8 @@
    ],
    "id": "brevetti",
    "perc": 80,
-   "agevMax": 140000
+   "agevMax": 140000,
+   "ciclico": true
   },
   {
    "nome": "Marchi+",
@@ -671,38 +672,6 @@
    "id": "basket-bond-lombardia"
   },
   {
-   "nome": "EuReCa Turismo 2026",
-   "ente": "Regione Emilia-Romagna",
-   "forma": [
-    "fp"
-   ],
-   "formaTxt": "Contributi per la qualificazione dell'offerta turistica",
-   "chiude": null,
-   "statoTxt": "Verifica la finestra sul portale regionale",
-   "sogg": [
-    "imp",
-    "pmii"
-   ],
-   "set": [
-    "tur"
-   ],
-   "reg": [
-    "Emilia-Romagna"
-   ],
-   "spese": [
-    "mur",
-    "en",
-    "mac",
-    "hw",
-    "sw"
-   ],
-   "link": "https://imprese.regione.emilia-romagna.it",
-   "note": [
-    "Riqualificazione e arredi di strutture turistiche."
-   ],
-   "id": "eureca-turismo-2026"
-  },
-  {
    "id": "bando-isi-inail",
    "nome": "Bando ISI INAIL",
    "ente": "INAIL",
@@ -842,8 +811,8 @@
     "fp"
    ],
    "formaTxt": "Fondo perduto 70% (tempo indeterminato) o 60% (tempo determinato)",
-   "chiude": null,
-   "statoTxt": "Domande dal 15/07/2026 – verifica risorse",
+   "chiude": "2028-12-31",
+   "statoTxt": "Sportello dal 15/07/2026 al 31/12/2028 salvo esaurimento (dotazione 7 mln)",
    "sogg": [
     "imp",
     "start",
@@ -866,37 +835,8 @@
    "note": [
     "Assunzione di dottori di ricerca per progetti di innovazione coerenti con la S3 lombarda."
    ],
-   "perc": 70
-  },
-  {
-   "id": "collabora-innova",
-   "nome": "Collabora & Innova – secondo sportello",
-   "ente": "Regione Lombardia",
-   "forma": [
-    "fp"
-   ],
-   "formaTxt": "Contributo a fondo perduto per progetti di R&S",
-   "chiude": null,
-   "statoTxt": "Da verificare finestra e requisiti",
-   "sogg": [
-    "imp",
-    "start",
-    "pmii",
-    "gr"
-   ],
-   "reg": [
-    "Lombardia"
-   ],
-   "spese": [
-    "rs",
-    "pers",
-    "cons"
-   ],
-   "pre": true,
-   "link": "https://www.bandi.regione.lombardia.it",
-   "note": [
-    "Progetti di ricerca e sviluppo in collaborazione."
-   ]
+   "perc": 70,
+   "apre": "2026-07-15"
   },
   {
    "id": "si40-2026",
@@ -1141,6 +1081,381 @@
    "note": [
     "In Italia le piattaforme autorizzate sono 37, di cui 30 attive negli ultimi 12 mesi: verifica sempre l'autorizzazione.",
     "Mercato in calo nel 2026: serve una campagna ben preparata e una community di investitori."
+   ]
+  },
+  {
+   "id": "toscana-internazionalizzazione-2026",
+   "nome": "Bando Internazionalizzazione 2026",
+   "ente": "Regione Toscana (PR FESR 2021-2027)",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Contributo a fondo perduto fino al 50% per servizi di internazionalizzazione",
+   "statoTxt": "Domande dal 18/11/2026 ore 10 al 18/12/2026 ore 16",
+   "apre": "2026-11-18",
+   "chiude": "2026-12-18",
+   "ciclico": false,
+   "sogg": [
+    "imp",
+    "pmii",
+    "start"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Toscana"
+   ],
+   "spese": [
+    "intl",
+    "cons",
+    "sw",
+    "circ"
+   ],
+   "perc": 50,
+   "link": "https://www.regione.toscana.it/ricerca-atti#/searchAttiDirigenti/detailsAttoDirigente/2026AD026092",
+   "note": [
+    "Dotazione oltre 15 mln, con riserva per turismo e commercio.",
+    "Fiere, promozione, Temporary Export Manager, studi per nuovi mercati (almeno il 60% del progetto); facoltativi digitalizzazione e sostenibilità.",
+    "Investimento minimo da 10.000 € (soglie diverse per dimensione: verifica sul decreto).",
+    "In regime GBER le spese partono dal giorno dopo la domanda; in de minimis ammesse dai 6 mesi precedenti."
+   ]
+  },
+  {
+   "id": "veneto-imprese-culturali-creative-2026",
+   "nome": "Imprese culturali, creative e dell'audiovisivo – Sub A Consolidamento (II edizione 2026)",
+   "ente": "Regione del Veneto – AVEPA",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Fondo perduto 70%, fino a 140.000 € (de minimis)",
+   "statoTxt": "Domande dal 15/10/2026 al 19/01/2027 ore 17 (graduatoria)",
+   "apre": "2026-10-15",
+   "chiude": "2027-01-19",
+   "ciclico": false,
+   "sogg": [
+    "imp",
+    "prof",
+    "pmii",
+    "start"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Veneto"
+   ],
+   "spese": [
+    "mac",
+    "hw",
+    "sw",
+    "cons",
+    "pers"
+   ],
+   "min": 15000,
+   "perc": 70,
+   "agevMax": 140000,
+   "link": "https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve",
+   "note": [
+    "Imprese con codici ATECO culturali e creativi (Allegato A1, DDR Cultura 19985/2026).",
+    "Ammessi i liberi professionisti avviati da più di 12 mesi.",
+    "Spese ammissibili dal 1/09/2025; domanda su Fondi.RVE. Dotazione 4,29 mln."
+   ]
+  },
+  {
+   "id": "marche-creazione-nuove-imprese-over36",
+   "nome": "Marche per le imprese: creazione di nuove imprese (over 36)",
+   "ente": "Regione Marche (FSE+)",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Contributo forfettario a fondo perduto di 20.000 € (de minimis)",
+   "statoTxt": "Prima finestra chiusa il 16/10/2026; seconda finestra dal 1/09/2027 al 30/09/2027",
+   "apre": "2027-09-01",
+   "chiude": "2027-09-30",
+   "ciclico": false,
+   "sogg": [
+    "asp",
+    "prof"
+   ],
+   "reg": [
+    "Marche"
+   ],
+   "agevMax": 20000,
+   "link": "https://www.regione.marche.it/Entra-in-Regione/Bandi/p/4?idb=28591",
+   "note": [
+    "Per disoccupati da almeno 180 giorni con Patto di servizio, residenti nelle Marche, età 36-65 anni.",
+    "Domande su SIFORM2; seconda finestra da 3,4 mln."
+   ]
+  },
+  {
+   "id": "lazio-voucher-internazionalizzazione-2027",
+   "nome": "Voucher Internazionalizzazione PMI 2027",
+   "ente": "Regione Lazio – Lazio Innova (PR FESR)",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Voucher di 15.240 € per ogni fiera B2B all'estero, fino a 3 fiere (max 45.720 €)",
+   "statoTxt": "Formulario dal 3/12/2026; invio domande dal 10/12/2026 ore 12 al 21/01/2027 ore 17 (graduatoria)",
+   "apre": "2026-12-10",
+   "chiude": "2027-01-21",
+   "ciclico": false,
+   "sogg": [
+    "imp",
+    "pmii",
+    "start"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Lazio"
+   ],
+   "need": {
+    "export": "Per partecipare con stand proprio a fiere internazionali nel 2027."
+   },
+   "spese": [
+    "intl"
+   ],
+   "agevMax": 45720,
+   "pre": true,
+   "link": "https://www.lazioinnova.it/bandi/voucher-internazionalizzazione-pmi-2027/",
+   "note": [
+    "Dotazione 15 mln, de minimis.",
+    "Le fiere devono svolgersi nel 2027; contratto diretto con l'organizzatore, esclusi gli stand collettivi."
+   ]
+  },
+  {
+   "id": "lazio-filiere-tecnologiche",
+   "nome": "Filiere Tecnologiche Lazio",
+   "ente": "Regione Lazio – Lazio Innova (PR FESR)",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Fondo perduto per R&S: piccole 45–60%, medie 35–50%, grandi 25–40%; max 3 mln per progetto",
+   "statoTxt": "Candidatura dei Soggetti Cardine via PEC entro il 9/12/2026; formulario dal 7/01/2027; domande dal 1/02/2027 al 2/03/2027",
+   "apre": "2027-02-01",
+   "chiude": "2027-03-02",
+   "ciclico": false,
+   "sogg": [
+    "imp",
+    "pmii",
+    "start",
+    "gr"
+   ],
+   "reg": [
+    "Lazio"
+   ],
+   "spese": [
+    "rs",
+    "pers",
+    "ip",
+    "cons",
+    "mac"
+   ],
+   "min": 200000,
+   "perc": 60,
+   "agevMax": 3000000,
+   "pre": true,
+   "link": "https://www.lazioinnova.it/bandi/filiere-tecnologiche/",
+   "note": [
+    "Dotazione 55 mln (20 mln riservati ad aerospazio, sicurezza e difesa).",
+    "Progetti aggregati attorno a un Soggetto Cardine (grande impresa o organismo di ricerca); PMI singole da 200.000 €, in collaborazione da 400.000 €.",
+    "Aree di specializzazione S3 del Lazio o tecnologie STEP."
+   ]
+  },
+  {
+   "id": "ligurcapital-fondo-equity",
+   "nome": "Fondo regionale per il capitale di rischio – Ligurcapital",
+   "ente": "Regione Liguria – Ligurcapital (PR FESR 2021-2027, azione 1.3.6)",
+   "forma": [
+    "priv"
+   ],
+   "formaTxt": "Equity e quasi-equity da 100.000 a 500.000 € con coinvestitore privato",
+   "statoTxt": "Sportello valutativo dal 22/09/2026 fino a esaurimento (dotazione 10 mln) – verifica disponibilità",
+   "apre": "2026-09-22",
+   "chiude": null,
+   "ciclico": false,
+   "sogg": [
+    "start",
+    "pmii",
+    "imp"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Liguria"
+   ],
+   "spese": [
+    "rs",
+    "mac",
+    "sw",
+    "pers",
+    "intl"
+   ],
+   "agevMin": 100000,
+   "agevMax": 500000,
+   "link": "https://www.ligurcapital.it",
+   "note": [
+    "Serve almeno un coinvestitore privato indipendente con quota dal 40% al 60% dell'operazione.",
+    "La Regione entra come socio di minoranza per un massimo di 5 anni.",
+    "Domanda sul portale Bandi Online di Ligurcapital."
+   ]
+  },
+  {
+   "id": "fvg-start-up-artigiane-2026",
+   "nome": "Contributi alle start up artigiane 2026",
+   "ente": "Regione Friuli Venezia Giulia – CATA",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Fondo perduto 40% (50% giovani, donne, aree svantaggiate)",
+   "statoTxt": "Sportello dal 31/03/2026 al 31/12/2026 ore 16, fino a esaurimento",
+   "apre": "2026-03-31",
+   "chiude": "2026-12-31",
+   "ciclico": true,
+   "sogg": [
+    "asp",
+    "imp"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Friuli Venezia Giulia"
+   ],
+   "spese": [
+    "mac",
+    "hw",
+    "sw",
+    "mur",
+    "cons",
+    "pers",
+    "form"
+   ],
+   "min": 1500,
+   "max": 75000,
+   "perc": 50,
+   "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/artigianato/FOGLIA493/FOGLIA9/",
+   "note": [
+    "Per imprese iscritte per la prima volta all'Albo imprese artigiane (AIA).",
+    "Spese dai 6 mesi prima ai 24 mesi dopo l'iscrizione AIA; domanda a programma concluso.",
+    "Bando annuale (canali CATA per l'artigianato)."
+   ]
+  },
+  {
+   "id": "fvg-agenzie-viaggio-2026",
+   "nome": "Contributi ad agenzie di viaggio e tour operator 2026",
+   "ente": "Regione Friuli Venezia Giulia",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Contributo de minimis fino al 100%, max 30.000 €",
+   "statoTxt": "Domande dal 23/11/2026 ore 10 al 1/03/2027 ore 16",
+   "apre": "2026-11-23",
+   "chiude": "2027-03-01",
+   "ciclico": false,
+   "sogg": [
+    "imp"
+   ],
+   "reg": [
+    "Friuli Venezia Giulia"
+   ],
+   "regSede": "operativa",
+   "set": [
+    "tur"
+   ],
+   "perc": 100,
+   "agevMax": 30000,
+   "link": "https://www.lavoroimpresa.fvg.it/portale/BrochureIncentivi/Brochure_Incentivi_FVG.pdf",
+   "note": [
+    "Per agenzie di viaggio e tour operator con sede legale o operativa in FVG.",
+    "Pacchetti turistici 2026 (max 23.000 €), 20% del canone di locazione (max 5.500 €), voli da Trieste Airport, convenzioni PromoTurismoFVG."
+   ]
+  },
+  {
+   "id": "fvg-manifattura-2030-economia-circolare",
+   "nome": "Agenda FVG Manifattura 2030 – transizione verso l'economia circolare",
+   "ente": "Regione Friuli Venezia Giulia (PR FESR 2021-2027)",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Contributo a fondo perduto per investimenti in economia circolare",
+   "statoTxt": "In apertura: domande dal 15/12/2026 ore 10 al 15/04/2027 ore 16 – intensità e importi da verificare sul bando",
+   "apre": "2026-12-15",
+   "chiude": "2027-04-15",
+   "ciclico": false,
+   "sogg": [
+    "imp",
+    "pmii"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Friuli Venezia Giulia"
+   ],
+   "set": [
+    "manif"
+   ],
+   "spese": [
+    "circ",
+    "mac",
+    "en"
+   ],
+   "link": "https://www.lavoroimpresa.fvg.it/portale/BrochureIncentivi/Brochure_Incentivi_FVG.pdf",
+   "note": [
+    "Riservato alle PMI manifatturiere."
+   ]
+  },
+  {
+   "id": "lazio-venture-2",
+   "nome": "Lazio Venture 2 e Venture Tech Lazio",
+   "ente": "Regione Lazio – Lazio Innova (PR FESR)",
+   "forma": [
+    "priv"
+   ],
+   "formaTxt": "Capitale di rischio tramite 6 fondi VC partecipati (100 mln) e 9 programmi di accelerazione pre-seed/seed (20 mln)",
+   "apre": null,
+   "chiude": null,
+   "ciclico": false,
+   "statoTxt": "Operativo: fondi avviati da luglio 2026, acceleratori da settembre 2026. Call Innova Venture 2 annunciata entro fine 2026 – da verificare",
+   "sogg": [
+    "start",
+    "pmii",
+    "imp"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "reg": [
+    "Lazio"
+   ],
+   "spese": [
+    "rs",
+    "sw",
+    "pers",
+    "intl"
+   ],
+   "link": "https://www.lazioinnova.it/news/venture-capital-il-lazio-punta-su-innovazione-imprese-e-nuovi-investimenti/",
+   "note": [
+    "Non c'è una domanda unica: la startup si candida ai fondi e agli acceleratori selezionati da Lazio Innova.",
+    "Ticket di investimento decisi da ciascun gestore."
    ]
   }
  ]
