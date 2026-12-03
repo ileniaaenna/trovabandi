@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-03",
  "bandi": [
   {
    "nome": "Nuova Sabatini",
@@ -343,10 +343,10 @@
    "forma": [
     "fp"
    ],
-   "formaTxt": "Fondo perduto per registrazione marchi UE e internazionali",
+   "formaTxt": "Fondo perduto 80% (marchi UE) o 90% (marchi internazionali), fino a 6.000 € o 9.000 € per marchio",
    "apre": "2026-12-03",
    "chiude": null,
-   "statoTxt": "Sportello dal 3/12/2026 ore 12",
+   "statoTxt": "Sportello aperto dal 3/12/2026 ore 12 (ogni giorno lavorativo 12–18) fino a esaurimento",
    "sogg": [
     "imp",
     "start",
@@ -363,9 +363,13 @@
    ],
    "link": "https://www.marchipiu2026.it",
    "note": [
-    "Dotazione ridotta (2 milioni): presentare il primo giorno."
+    "Dotazione ridotta (2 milioni): presentare il primo giorno.",
+    "Maggiorazione di 5 punti per imprese con certificazione della parità di genere.",
+    "Sede legale e operativa in Italia; marchio già registrato EUIPO o pubblicato nel Madrid Monitor prima della domanda."
    ],
-   "id": "marchi"
+   "id": "marchi",
+   "perc": 90,
+   "agevMax": 9000
   },
   {
    "nome": "Disegni+",
@@ -680,7 +684,7 @@
    ],
    "formaTxt": "Fondo perduto 65%, fino a 130.000 €",
    "chiude": "2026-05-28",
-   "statoTxt": "Bando annuale: edizione 2025 chiusa, nuova edizione attesa (avviso di solito a fine anno)",
+   "statoTxt": "Bando annuale: edizione 2025 chiusa (domande fino al 28/05/2026); nuova edizione attesa a fine dicembre 2026 / inizio 2027",
    "sogg": [
     "imp",
     "start",
@@ -881,12 +885,13 @@
    "nome": "Accordi per l'innovazione – automotive",
    "ente": "MIMIT",
    "forma": [
-    "fp"
+    "fp",
+    "tasso"
    ],
-   "formaTxt": "Fondo perduto 45% piccole, 35% medie, 25% grandi imprese",
+   "formaTxt": "Fondo perduto fino al 50% ricerca industriale e 25% sviluppo sperimentale (+ maggiorazioni), più eventuale finanziamento agevolato fino al 20%",
    "apre": "2026-11-25",
    "chiude": null,
-   "statoTxt": "Sportello dal 25/11/2026 ore 10 fino a esaurimento",
+   "statoTxt": "Sportello Centro-Nord sospeso (DD 26/11/2026); resta aperto solo per progetti nel Mezzogiorno fino a esaurimento",
    "sogg": [
     "imp",
     "pmii",
@@ -902,11 +907,25 @@
     "cons"
    ],
    "pre": true,
-   "link": "https://www.mimit.gov.it",
+   "link": "https://www.mimit.gov.it/it/incentivi/automotive-accordi-per-linnovazione-nella-filiera",
    "note": [
-    "Progetti di ricerca e sviluppo nella filiera automotive: verifica la soglia minima di progetto."
+    "Progetti di ricerca e sviluppo nella filiera automotive da 5 a 40 milioni di euro, durata 18–36 mesi.",
+    "Maggiorazioni fino a +10 punti (PMI) per progetti in collaborazione con organismi di ricerca.",
+    "Per i progetti fuori dal Mezzogiorno i termini sono sospesi dal decreto direttoriale del 26/11/2026."
    ],
-   "perc": 45
+   "perc": 50,
+   "reg": [
+    "Abruzzo",
+    "Basilicata",
+    "Calabria",
+    "Campania",
+    "Molise",
+    "Puglia",
+    "Sardegna",
+    "Sicilia"
+   ],
+   "min": 5000000,
+   "max": 40000000
   },
   {
    "id": "piemonte-digitalizzazione-efficientamento",
@@ -1456,6 +1475,167 @@
    "note": [
     "Non c'è una domanda unica: la startup si candida ai fondi e agli acceleratori selezionati da Lazio Innova.",
     "Ticket di investimento decisi da ciascun gestore."
+   ]
+  },
+  {
+   "id": "umbria-fonti-rinnovabili-2026",
+   "nome": "Avviso Fonti Rinnovabili 2026",
+   "ente": "Regione Umbria – Gepafin (PR FESR 2021-2027, azione 2.2.1)",
+   "forma": [
+    "tasso",
+    "fp"
+   ],
+   "formaTxt": "Finanziamento agevolato all'1% (84 mesi) che copre fino all'80% della spesa, con remissione a fondo perduto fino al 50%",
+   "statoTxt": "Sportello dal 4/09/2026 ore 12 al 31/12/2026 ore 12, salvo esaurimento – verifica disponibilità",
+   "apre": "2026-09-04",
+   "chiude": "2026-12-31",
+   "ciclico": false,
+   "sogg": [
+    "prof",
+    "imp",
+    "start",
+    "pmii",
+    "gr"
+   ],
+   "reg": [
+    "Umbria"
+   ],
+   "spese": [
+    "en"
+   ],
+   "min": 25000,
+   "max": 700000,
+   "perc": 80,
+   "link": "https://www.gepafin.it",
+   "note": [
+    "Impianti fotovoltaici e sistemi di accumulo per autoconsumo.",
+    "Copertura: 80% professionisti, micro e piccole; 65% (FV) / 60% (accumulo) medie; 50% grandi. +5 punti per chi aderisce a una CER.",
+    "Spesa da 25.000 a 350.000 € (700.000 € per le grandi imprese).",
+    "Esclusi agricoltura, produzione di energia, finanza e immobiliare. Dotazione 17 mln."
+   ]
+  },
+  {
+   "id": "abruzzo-micro-prestiti",
+   "nome": "Abruzzo Micro Prestiti – giovani e donne",
+   "ente": "Regione Abruzzo – FiRA (PR FSE+ 2021-2027)",
+   "forma": [
+    "tasso",
+    "fp"
+   ],
+   "formaTxt": "Prestito a tasso zero da 10.000 a 80.000 € senza garanzie + fondo perduto pari al 30% del prestito (max 24.000 €)",
+   "statoTxt": "Sportello dal 12/05/2026 ore 12 fino a esaurimento delle risorse di ciascuna linea – verifica disponibilità",
+   "apre": "2026-05-12",
+   "chiude": null,
+   "ciclico": false,
+   "sogg": [
+    "asp",
+    "prof",
+    "imp",
+    "start"
+   ],
+   "dim": [
+    "micro",
+    "piccola",
+    "media"
+   ],
+   "anniMax": 2,
+   "reg": [
+    "Abruzzo"
+   ],
+   "need": {
+    "gf": "Linea A: almeno il 70% dei soci tra 18 e 35 anni; Linea B: almeno il 70% donne."
+   },
+   "spese": [
+    "mac",
+    "hw",
+    "sw",
+    "mur",
+    "cons",
+    "pers"
+   ],
+   "min": 13000,
+   "max": 104000,
+   "agevMin": 10000,
+   "agevMax": 80000,
+   "link": "https://www.fira.it",
+   "note": [
+    "Imprese attive da non più di 24 mesi (o da costituire) e liberi professionisti.",
+    "Sede in Abruzzo o impegno ad aprirla prima della firma del contratto.",
+    "Durata del prestito 36–84 mesi con 12 di preammortamento. Domanda su RASportello.",
+    "Dotazione 19 mln divisa a metà tra linea giovani e linea donne."
+   ]
+  },
+  {
+   "id": "crescita-trentino-2026",
+   "nome": "Crescita Trentino 2026 (L.p. 6/2023)",
+   "ente": "Provincia autonoma di Trento",
+   "forma": [
+    "fp"
+   ],
+   "formaTxt": "Contributo a fondo perduto (de minimis) su investimenti, energia, internazionalizzazione, ricerca e sicurezza: percentuali per misura (es. sicurezza fino al 60%)",
+   "statoTxt": "Domande dal 15/09/2026 ore 12 per l'annualità 2026 (una domanda per anno) – aiuto annuale",
+   "apre": "2026-09-15",
+   "chiude": null,
+   "ciclico": true,
+   "sogg": [
+    "imp",
+    "start",
+    "pmii",
+    "gr"
+   ],
+   "reg": [
+    "Trentino-Alto Adige"
+   ],
+   "spese": [
+    "mac",
+    "hw",
+    "en",
+    "intl",
+    "rs",
+    "sic"
+   ],
+   "max": 300000,
+   "link": "https://www.provincia.tn.it/Servizi/Aiuto-annuale-Crescita-Trentino-L.p.-6-2023",
+   "note": [
+    "Solo Provincia autonoma di Trento: unità operativa in provincia.",
+    "Spesa massima 300.000 € per domanda, anche combinando più misure.",
+    "Ammesse spese sostenute nei 18 mesi precedenti l'apertura.",
+    "Ricerca: contributo al 40% per progetti fino a 200.000 €."
+   ]
+  },
+  {
+   "id": "basket-bond-lazio",
+   "nome": "Basket Bond Lazio – minibond garantiti",
+   "ente": "Regione Lazio – Lazio Innova (PR FESR 2021-2027)",
+   "forma": [
+    "priv",
+    "gar"
+   ],
+   "formaTxt": "Emissione di minibond da 1 a 3 milioni € sottoscritti da investitori, con garanzia del Fondo regionale Minibond",
+   "statoTxt": "Manifestazioni di interesse aperte fino al 30/09/2027 (prorogato, BURL 21/04/2026)",
+   "apre": null,
+   "chiude": "2027-09-30",
+   "ciclico": false,
+   "sogg": [
+    "imp",
+    "pmii"
+   ],
+   "reg": [
+    "Lazio"
+   ],
+   "spese": [
+    "mac",
+    "rs",
+    "intl",
+    "pers",
+    "rif"
+   ],
+   "agevMin": 1000000,
+   "agevMax": 3000000,
+   "link": "https://www.farelazio.it",
+   "note": [
+    "Per PMI con sede operativa nel Lazio che vogliono raccogliere debito tramite minibond.",
+    "Domanda con manifestazione di interesse su farelazio.it; portafoglio da costituire entro il 31/12/2027."
    ]
   }
  ]

@@ -1,5 +1,14 @@
 # Aggiornamenti
 
+## 03/12/2026
+- Aggiunto: Avviso Fonti Rinnovabili 2026 – Umbria (finanziamento all'1% con remissione fino al 50%, fino al 31/12/2026). Fonti: edotto.com, solareindustriale.it
+- Aggiunto: Abruzzo Micro Prestiti – giovani e donne (sportello dal 12/05/2026 fino a esaurimento). Fonte: avviso su coesione.regione.abruzzo.it
+- Aggiunto: Crescita Trentino 2026 – Provincia autonoma di Trento (domande dal 15/09/2026, aiuto annuale). Fonti: provincia.tn.it, ufficiostampa.provincia.tn.it, ladige.it
+- Aggiunto (fundraising): Basket Bond Lazio – minibond garantiti (manifestazioni di interesse fino al 30/09/2027). Fonti: BURL 21/04/2026 su lazioeuropa.it, regione.lazio.it
+- Aggiornato Accordi per l'innovazione – automotive: sportello Centro-Nord sospeso dal DD 26/11/2026, resta aperto solo per il Mezzogiorno; aggiunti soglie 5–40 mln e intensità. Fonte: mimit.gov.it
+- Aggiornato Marchi+: sportello aperto dal 3/12/2026, contributo 80% (UE) / 90% (internazionali), fino a 6.000/9.000 € per marchio. Fonte: mimit.gov.it
+- Aggiornato Bando ISI INAIL: nuova edizione attesa a fine dicembre 2026 / inizio 2027. Fonte: ipsoa.it (avviso 2025 pubblicato il 19/12/2025)
+
 ## 30/11/2026
 - Aggiunto: Bando Internazionalizzazione 2026 – Toscana (domande fino al 18/12/2026). Fonti: confcommercio.firenze.it, pragma.management, decreto 2026AD026092 su regione.toscana.it
 - Aggiunto: Imprese culturali, creative e dell'audiovisivo Sub A, II edizione – Veneto (fino al 19/01/2027). Fonti: artigianivenezia.it (scheda del bando DGR 993/2026), regione.veneto.it
